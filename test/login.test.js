@@ -1,4 +1,4 @@
-const  request  =  require ( 'superteste' ) ; 
+const  request  =  require ( 'supertest' ) ; 
 const { expect }  =  require( 'chai' ) 
 
 describe('login', () => {
